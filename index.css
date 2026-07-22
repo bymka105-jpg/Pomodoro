@@ -1,0 +1,133 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background: #f7f4ef;
+  font-family: "Inter", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+.app {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+.phone-screen {
+  width: 390px;
+  min-height: 760px;
+  background: #ffffff;
+  border-radius: 28px;
+  padding: 24px;
+  border: 1px solid #d7d2ca;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.08);
+}
+.mode {
+  display: block;
+  width: fit-content;
+  margin: 0 auto;
+  padding: 8px 18px;
+  background: #f2d4cb;
+  color: #c56b53;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 700;
+}
+.timer {
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+}
+.circle {
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  background: conic-gradient(#c56b53 75%, #e8e3db 0);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.inner-circle {
+  width: 210px;
+
+  height: 210px;
+
+  background: #ffffff;
+
+  border-radius: 50%;
+
+  border: 1px solid #efe8df;
+
+  display: flex;
+
+  flex-direction: column;
+
+  justify-content: center;
+
+  align-items: center;
+}
+.session-label {
+  font-size: 14px;
+  color: #666;
+  margin-top: 6px;
+}
+.time {
+  font-family: "Manrope", sans-serif;
+
+  font-size: 60px;
+
+  font-weight: 800;
+
+  letter-spacing: -2px;
+
+  color: #252525;
+}
+.controls {
+  display: flex;
+  gap: 12px;
+  margin-top: 40px;
+}
+.controls button {
+  flex: 1;
+  height: 54px;
+  border-radius: 14px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s;
+}
+.start-btn {
+  background: #c56b53;
+  color: white;
+  border: none;
+}
+.pause-btn {
+  background: #f5f2ee;
+  color: #252525;
+  border: 1px solid #d8d3cb;
+}
+.reset-btn {
+  background: #f5f2ee;
+  color: #252525;
+  border: 1px solid #d8d3cb;
+}
+.start-btn:hover {
+  background: #b85f48;
+}
+.pause-btn:hover {
+  background: #ece7e1;
+}
+.reset-btn:hover {
+  background: #ece7e1;
+}
+.start-btn:active {
+  transform: scale(0.98);
+}
+button:focus {
+  outline: 3px solid #e9c7bc;
+  outline-offset: 3px;
+}
