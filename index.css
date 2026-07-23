@@ -131,3 +131,7 @@ button:focus {
   outline: 3px solid #e9c7bc;
   outline-offset: 3px;
 }
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
